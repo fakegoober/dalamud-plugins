@@ -2,11 +2,7 @@
 
 add-ons (plugins) for Final Fantasy XIV. you need XIVLauncher with Dalamud turned on.
 
-## SlappyHook (18+)
-
-a simpler set of windows for Slappy & Grabby. you need [Slappy & Grabby](https://github.com/CandyAppleUwU/SlappyGrabby) installed too.
-
-### how to install
+## how to install
 
 1. in game, type `/xlsettings` in chat
 2. open the **experimental** tab
@@ -17,14 +13,39 @@ https://raw.githubusercontent.com/fakegoober/dalamud-plugins/main/repo.json
 ```
 
 4. click the **+** button, then the save button
-5. type `/xlplugins`, search for **SlappyHook** and click **install**
+5. type `/xlplugins`, search for **the plugin you want** and click **install**
 
-more about it: [SlappyHook](https://github.com/fakegoober/SlappyHook)
+you only add the link once. updates show up in the plugin list after that.
 
-## Feishin Honorific
+## the plugins
 
-shows the song you're listening to in [Feishin](https://github.com/jeffvli/feishin) as your character's title.
-it isn't in the link above. how to get it: [Feishin Honorific](https://github.com/fakegoober/FeishinHonorific)
+### [OC Swapper](https://github.com/fakegoober/OCSwapper)
+
+switch your whole character look to another OC in one click.
+
+- open it: `/ocs`, or the dropdown in your Character window
+- works with: Penumbra, Glamourer, Customize+ and Moodles
+
+### [Feishin Honorific](https://github.com/fakegoober/FeishinHonorific)
+
+shows the song you're listening to as your character's title.
+
+- open it: `/feishin`
+- you need: the Honorific plugin and the [Feishin](https://github.com/jeffvli/feishin) music player
+
+### [SyncStat](https://github.com/fakegoober/SyncStat)
+
+shows how heavy the players around you (and you) are on your graphics card.
+
+- open it: `/syncstat`
+- you need: PlayerSync or Lightless
+
+### [SlappyHook](https://github.com/fakegoober/SlappyHook) (18+)
+
+a simpler set of windows for Slappy & Grabby.
+
+- open it: `/slappyhook` shows whether it found Slappy
+- you need: [Slappy & Grabby](https://github.com/CandyAppleUwU/SlappyGrabby)
 
 ## something broken?
 
