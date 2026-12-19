@@ -1,0 +1,30 @@
+[
+  {
+    "Author": "goober",
+    "Name": "SlappyHook",
+    "InternalName": "SlappyHook",
+    "AssemblyVersion": "0.3.0.0",
+    "Description": "Replaces the windows of Slappy & Grabby (18+) with a cleaner, simpler interface. Every feature stays Slappy's; SlappyHook only changes the look. Needs Slappy & Grabby installed. Turn it off in Settings > Interface.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "slappy",
+      "ui",
+      "nsfw"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "A cleaner interface for Slappy & Grabby.",
+    "AcceptsFeedback": true,
+    "Changelog": "- Short tutorials for the main window and DPS settings\n- 18+ is off by default, and its options stay hidden while off\n- Small windows dock to each other and to the DPS settings",
+    "LastUpdate": 1797621371,
+    "RepoUrl": "https://github.com/fakegoober/SlappyHook",
+    "DownloadLinkInstall": "https://github.com/fakegoober/dalamud-plugins/releases/download/SlappyHook-v0.3.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/fakegoober/dalamud-plugins/releases/download/SlappyHook-v0.3.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/fakegoober/dalamud-plugins/releases/download/SlappyHook-v0.3.0.0/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]
