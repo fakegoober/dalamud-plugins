@@ -91,8 +91,8 @@
     "Author": "goober",
     "Name": "SyncStat",
     "InternalName": "SyncStat",
-    "AssemblyVersion": "0.3.1.0",
-    "Description": "Reads the VRAM and triangle figures PlayerSync and Lightless compute for each pair and writes anonymised samples for threshold tuning, breaks down your own character by item, mod, texture and model, and can pause people synced by both plugins in PlayerSync. /syncstat opens the window.",
+    "AssemblyVersion": "0.5.0.0",
+    "Description": "Shows how heavy the synced players around you are on your graphics card, and what your own character costs them. Needs PlayerSync or Lightless. /syncstat opens it.",
     "ApplicableVersion": "any",
     "Tags": [
       "diagnostics",
@@ -108,13 +108,13 @@
     "Punchline": "PlayerSync / Lightless stats: per-player VRAM and triangles, your own breakdown, duplicate-pair handling.",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/fakegoober/SyncStat",
-    "Changelog": "- First release",
-    "LastUpdate": 1797708363,
-    "IconUrl": "https://raw.githubusercontent.com/fakegoober/SyncStat/main/Data/icon.png",
-    "DownloadLinkInstall": "https://github.com/fakegoober/dalamud-plugins/releases/download/SyncStat-v0.3.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/fakegoober/dalamud-plugins/releases/download/SyncStat-v0.3.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/fakegoober/dalamud-plugins/releases/download/SyncStat-v0.3.1.0/latest.zip",
+    "Changelog": "- New window in the game's style, with a history of past sessions\n- Compress tab: converts mod textures to BC7 in game, with undo\n- Duplicates are paused in Lightless now, or by SyncHook if it's on",
+    "LastUpdate": 1797740961,
+    "DownloadLinkInstall": "https://github.com/fakegoober/dalamud-plugins/releases/download/SyncStat-v0.5.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/fakegoober/dalamud-plugins/releases/download/SyncStat-v0.5.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/fakegoober/dalamud-plugins/releases/download/SyncStat-v0.5.0.0/latest.zip",
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "IconUrl": "https://raw.githubusercontent.com/fakegoober/SyncStat/main/Data/icon.png"
   }
 ]
