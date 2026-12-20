@@ -34,7 +34,7 @@
     "Name": "OC Swapper",
     "InternalName": "OCSwapper",
     "AssemblyVersion": "0.4.0.0",
-    "Description": "Swap your OC's Penumbra collection, Glamourer automation, Customize+ profile and Moodles at once. /ocs",
+    "Description": "Switches your whole look to another OC in one click: mods, outfit, body and moodles. Works with Penumbra, Glamourer, Customize+ and Moodles. /ocs opens it.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/fakegoober/OCSwapper",
     "Tags": [
@@ -52,12 +52,12 @@
     "AcceptsFeedback": true,
     "Changelog": "- Pick a mod preset name per OC in /ocs\n- Every mod with a preset of that name gets it on swap",
     "LastUpdate": 1797708977,
-    "IconUrl": "https://raw.githubusercontent.com/fakegoober/OCSwapper/main/Data/icon.png",
     "DownloadLinkInstall": "https://github.com/fakegoober/dalamud-plugins/releases/download/OCSwapper-v0.4.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/fakegoober/dalamud-plugins/releases/download/OCSwapper-v0.4.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/fakegoober/dalamud-plugins/releases/download/OCSwapper-v0.4.0.0/latest.zip",
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "IconUrl": "https://raw.githubusercontent.com/fakegoober/OCSwapper/main/Data/icon.png"
   },
   {
     "Author": "goober",
