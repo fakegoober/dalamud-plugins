@@ -4,7 +4,7 @@
     "Name": "Feishin Honorific",
     "InternalName": "FeishinHonorific",
     "AssemblyVersion": "0.1.0.0",
-    "Description": "Connects to Feishin's Remote Control server and sets your character title through Honorific while music plays.\nRequires Honorific and Feishin's Remote Control server to be enabled.\n/feishin - open settings\n/feishin on|off|toggle - enable or disable the title",
+    "Description": "Shows the song you're playing in Feishin as your Honorific title. Needs Honorific, and Feishin with its remote control server turned on. /feishin opens the settings.",
     "ApplicableVersion": "any",
     "Tags": [
       "music",
@@ -22,12 +22,12 @@
     "RepoUrl": "https://github.com/fakegoober/FeishinHonorific",
     "Changelog": "- First release",
     "LastUpdate": 1797708366,
-    "IconUrl": "https://raw.githubusercontent.com/fakegoober/FeishinHonorific/main/Data/icon.png",
     "DownloadLinkInstall": "https://github.com/fakegoober/dalamud-plugins/releases/download/FeishinHonorific-v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/fakegoober/dalamud-plugins/releases/download/FeishinHonorific-v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/fakegoober/dalamud-plugins/releases/download/FeishinHonorific-v0.1.0.0/latest.zip",
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "IconUrl": "https://raw.githubusercontent.com/fakegoober/FeishinHonorific/main/Data/icon.png"
   },
   {
     "Author": "goober",
